@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icon/database.svg</file>
+        <file>icon/globe.svg</file>
+        <file>icon/home.svg</file>
+        <file>icon/picture.jpg</file>
+        <file>icon/sun.svg</file>
+    </qresource>
+</RCC>
